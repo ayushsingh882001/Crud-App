@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+  font-family: Arial;
+  background: #f4f4f4;
+  padding: 20px;
+}
+
+input, button {
+  padding: 8px;
+  margin: 5px;
+}
+
+table {
+  width: 100%;
+  background: white;
+  margin-top: 20px;
+}
+
+th, td {
+  padding: 10px;
+  text-align: center;
+}
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Crud Operation</h2>
+
+        <input type="text" placeholder="Enter the name" id="name">
+        <input type="number" placeholder="Enter the age" id="age">
+
+        <button onclick="addUser()">Add</button>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Age</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody id="tablebody"></tbody>
+        </table>
+    </div>
+
+    <script src="crud.js"></script>
+</body>
+</html>
